@@ -1,0 +1,273 @@
+/* ===================== GLOBAL / PROCESS / ETAPES - RESPONSIVE ===================== */
+
+h1, h2 {
+    text-transform: uppercase;
+    text-align: center;
+    font-family: "Kodchasan";
+    font-weight: 300;
+}
+
+h1 span {
+    font-size: 55px;
+}
+
+p, a, li {
+    font-family: 'OpenSans';
+    font-weight: 400;
+}
+
+section {
+    background-color: #000;
+}
+
+strong {
+    font-weight: 700;
+}
+
+.agence-review {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.agence-review h3{
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #fff;
+    text-shadow: 0 0 3px #000000, 0 0 6px #000, 0 0 48px #000;
+}
+
+.etape-title {
+    font-size: 25px;
+}
+
+.etape-bottom-title {
+    font-size: 40px;
+}
+
+#prochaine-etape {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 50px 30px;
+}
+
+#prochaine-etape div{
+        width: 80%;
+    max-width: 1000px;
+}
+
+.neon-num {
+    position: initial;
+    color: #fff;
+    font-size: 40px;
+}
+
+#prochaine-etape ul {
+    width: 550px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+#prochaine-etape li {
+    list-style: none;
+    text-align: center;
+    padding: 25px;
+}
+
+#prochaine-etape li h3 {
+    /* color: #000; */
+    /* font-family: 'Gill Sans', sans-serif; */
+    font-family: 'Kodchasan';
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 25px;
+    color: #fff;
+    text-shadow: 0 0 3px #000000, 0 0 6px #000, 0 0 48px #000;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#prochaine-etape li p {
+    color: #000;
+    font-family: 'Gill Sans', sans-serif;
+}
+
+.first-list {
+    background-color: #ce82bb;
+}
+
+.second-list {
+    background-color: #5aceb8;
+}
+
+.third-list {
+    background-color: #7abd73;
+}
+
+#prochaine-etape div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.image-left {
+    width: 25%;
+    object-fit: contain;
+}
+
+.image-right {
+    width: 80%;
+    object-fit: contain;
+}
+
+/* ===================== TABLET (max 1024px) ===================== */
+@media (max-width: 1024px) {
+    h1 span {
+        font-size: 40px;
+    }
+
+    /* .process-container {
+        padding: 40px 30px;
+    }
+
+    .process-details {
+        flex-direction: column;
+        gap: 40px;
+        padding: 20px 0;
+    }
+
+    .process-details aside {
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .process-details div {
+        width: 100%;
+        max-width: 500px;
+        justify-content: center;
+    }
+
+    .process-details img {
+        left: 0;
+        scale: 1;
+        width: 100%;
+    } */
+
+    .etape-title {
+        font-size: 20px;
+    }
+
+    .etape-bottom-title {
+        font-size: 30px;
+    }
+
+    #prochaine-etape ul {
+        width: 100%;
+        max-width: 550px;
+    }
+
+    .image-left,
+    .image-right {
+        height: 400px;
+    }
+}
+
+/* ===================== MOBILE (max 768px) ===================== */
+@media (max-width: 768px) {
+    h1 span {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    .process-container {
+        padding: 0px 20px;
+        gap: 25px;
+    }
+
+    .process-details {
+        gap: 25px;
+    }
+
+    .process-details h3 {
+        font-size: 16px;
+    }
+
+    .process-details p {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .neon-num {
+        font-size: 30px;
+    }
+
+    #prochaine-etape {
+        padding: 50px 20px;
+        gap: 25px;
+    }
+
+    #prochaine-etape ul {
+        width: 100%;
+    }
+
+    #prochaine-etape li {
+        padding: 20px 15px;
+    }
+
+    #prochaine-etape li h3 {
+        font-size: 18px;
+    }
+
+    #prochaine-etape li p {
+        font-size: 14px;
+    }
+
+    #prochaine-etape div {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    .image-left,
+    .image-right {
+        height: auto;
+        width: 100%;
+    }
+    .image-right{
+        display: none;
+    }
+
+    .etape-title {
+        font-size: 17px;
+    }
+
+    .etape-bottom-title {
+        font-size: 24px;
+    }
+
+    .texte-give {
+        font-size: 14px;
+        text-align: center;
+        padding: 0 10px;
+    }
+}
+
+/* ── À ajouter dans ton CSS existant ── */
+
+.step-li {
+  opacity: 0;
+  transform: translateX(-30px);
+  transition:
+    opacity 0.5s ease,
+    transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.step-li.step-visible {
+  opacity: 1;
+  transform: translateX(0);
+}

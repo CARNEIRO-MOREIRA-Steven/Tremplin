@@ -1,0 +1,202 @@
+.banner-container {
+    width: auto;
+    position: relative;
+    height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: #000000;
+}
+.banner-top{
+    width: 100%;
+    text-align: center;
+    padding: 0px;
+    display: flex;
+    margin: 0;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 400;
+    height: 50px;
+    position: absolute;
+    background-color: #00000088;
+}
+.bloc-title{
+    display: flex;
+    position: absolute;
+    flex-direction: column;
+    top: 30%;
+    width: 100%;
+}
+.banner-image {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+.banner-section-texte{
+    display: flex;
+    right: 0;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 5;
+    gap: 50px;
+    background-color: black;
+    padding-bottom: 50px;
+    width: 70%;
+    max-width: 1000px;
+    padding: 50px 0;
+    
+}
+.decoration-banner {
+    position: absolute;
+    width: 105%;
+    z-index: 1;
+    height: 20vh;
+    background: #000000;
+    top: 500px;
+    rotate: -2deg;
+    left: 0;
+    z-index: 1;
+}
+.banner-section-title {
+    /* position: absolute; */
+    bottom: 7%;
+    text-align: center;
+    width: 110%;
+    rotate: -4deg;
+    background-color: black;
+    height: 15vh;
+    z-index: 5;
+}
+.banner-title{
+    /* position: absolute; */
+    text-align: center;
+    /* top: 30%; */
+    font-size: 70px;
+    width: 100%;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+.bloc-title img{
+    width: 200px;
+    position: relative;
+    height: auto;
+    object-fit: cover;
+    left: 65%;
+    top: -40px;
+}
+
+.banner-texte{
+    width: 100%;
+    text-align: justify;
+    font-size: 20px;
+    font-family: 'Kodchasan';
+}
+.banner-texte span{
+    font-weight: 700;
+}
+.banner-cta img {
+    height: 30px;
+    border-radius: 0 50px 50px 0;
+    border: solid 1px;
+    padding: 5px 5px;
+}
+.banner-cta{
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+.banner-cta a {
+    border-radius: 50px 0 0 50px;
+    border: solid 1px;
+    padding: 5px 15px;
+}
+.quizz-intro{
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    width: 100%;
+    z-index: 5;
+    top: 0;
+    text-align: center;
+}
+
+/* Responsive styles */
+@media (max-width: 1023px) {
+    .banner-container {
+        height: 100vh;
+    }
+    .banner-section-texte {
+        height: 30vh;
+        padding: 10px;
+        align-items: center;
+    }
+    .banner-title {
+        font-size: 28px;
+    }
+    .banner-texte {
+        width: 80%;
+        font-size: 18px;
+        padding-right: 0;
+    }
+    .decoration-banner {
+        height: 15vh;
+        top: 60%;
+    }
+    .banner-section-title {
+        height: 12vh;
+        bottom: 5%;
+        width: 100%;
+    }
+}
+
+@media (max-width: 767px) {
+    .banner-container {
+        height: auto;
+    }
+    .banner-image {
+        height: 100%;
+    }
+    .banner-section-texte {
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 25px 20px 50px 20px;
+        gap: 25px;
+        width: auto;
+    }
+    .banner-title {
+        font-size: 25px;
+        text-align: center;
+    }
+    .banner-texte {
+        width: 90%;
+        font-size: 16px;
+        padding-right: 0;
+    }
+    .decoration-banner {
+        height: 10vh;
+    }
+    .banner-section-title {
+        height: 10vh;
+        bottom: 3%;
+        width: 100%;
+    }
+    .banner-top{
+        position: relative;
+        padding: 15px 5px;
+        flex-direction: column;
+        height: auto;
+    }
+    .bloc-title img{
+        width: 100px;
+        top: -10px;
+    }
+}

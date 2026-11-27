@@ -1,0 +1,238 @@
+/* ===================== ABOUT ===================== */
+
+.about-agence {
+    display: flex;
+    flex-direction: row;
+    padding: 50px;
+    justify-content: space-between;
+}
+
+.about-agence-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    max-width: 60%;
+    padding: 0 10px;
+    justify-content: space-between;
+}
+
+.about-agence-details a {
+    color: #5aceb8;
+    border: solid 1px #5aceb8;
+    width: max-content;
+    padding: 10px;
+    border-radius: 50px;
+}
+
+.about-agence-details ul {
+    margin-left: 40px;
+    padding: 25px;
+}
+
+.about-agence img {
+    width: 400px;
+    max-width: 40%;
+}
+
+.about-agence-details aside {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.about-agence-details aside div {
+    display: flex;
+    padding: 20px;
+    background-color: #5aceb8;
+    width: 180px;
+    text-align: center;
+    justify-content: center;
+    align-items: center !important;
+}
+
+.about-agence-details aside div span {
+    font-size: 25px;
+    font-weight: 700;
+    color: #000;
+}
+
+.about-agence-details aside div p {
+    font-weight: 700;
+    color: #000;
+    font-family: 'Gill Sans', sans-serif;
+}
+
+.agence-details-second-texte {
+    padding: 25px 0 0 0;
+}
+
+.detail-agence {
+    display: flex;
+    flex-direction: column;
+}
+
+.detail-agence p, .detail-agence li {
+    font-family: 'Gill Sans', sans-serif;
+}
+
+aside p {
+    font-family: 'Kodchassan';
+}
+
+/* ===================== LOGO WRAP ===================== */
+
+/* Le wrapper occupe toute la largeur et centre le logo */
+.about-logo-wrap {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Logo éteint : taille de référence, visible par défaut */
+.about-logo-off {
+    display: block;
+    width: 200px;
+    position: relative; /* reste dans le flux = fixe la hauteur du wrapper */
+    opacity: 1;
+    transition: opacity 0.7s ease;
+}
+
+.about-logo-off.logo-fade-out {
+    opacity: 0;
+}
+
+/* Logo allumé : exactement superposé, même taille */
+.about-logo-on {
+    display: block;
+    width: 200px;
+    position: absolute;
+    /* centré horizontalement dans le flex wrapper */
+    left: 50%;
+    transform: translateX(-50%);
+    top: 0;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0;
+    transition: opacity 0.7s ease;
+}
+
+.about-logo-on.logo-fade-in {
+    opacity: 1;
+}
+
+/* ===================== STAT CARDS ===================== */
+
+.stat-card {
+    opacity: 0;
+    transform: scale(0.75);
+    transition:
+        opacity 0.4s ease,
+        transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.stat-card.stat-visible {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* ===================== TABLET large (max 1459px) ===================== */
+@media (max-width: 1459px) {
+    .about-agence-details aside {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-agence img {
+        width: 400px;
+        position: sticky;
+        top: 25px;
+        left: 31%;
+        height: 100%;
+    }
+}
+
+/* ===================== TABLET (max 1024px) ===================== */
+@media (max-width: 1024px) {
+    .about-agence {
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 30px;
+        gap: 40px;
+    }
+
+    .about-agence-details {
+        max-width: 100%;
+        width: 100%;
+        padding: 0;
+    }
+
+    .about-agence > img {
+        width: 100%;
+        max-width: 500px;
+        position: static;
+        height: auto;
+    }
+
+    .about-agence-details aside {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .about-agence-details aside div {
+        width: 100%;
+    }
+
+    .about-logo-off,
+    .about-logo-on {
+        width: 180px;
+    }
+}
+
+/* ===================== MOBILE (max 768px) ===================== */
+@media (max-width: 768px) {
+    .about-agence {
+        padding: 50px 20px;
+        gap: 30px;
+    }
+
+    .about-agence-details {
+        gap: 15px;
+    }
+
+    .about-agence-details ul {
+        margin-left: 15px;
+        padding: 15px 10px;
+    }
+
+    .about-agence > img {
+        max-width: 100%;
+        border-radius: 4px;
+    }
+
+    .about-agence-details aside {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .about-agence-details aside div {
+        padding: 15px;
+        width: 100%;
+    }
+
+    .about-agence-details aside div span {
+        font-size: 20px;
+    }
+
+    .about-logo-off,
+    .about-logo-on {
+        width: 150px;
+    }
+}

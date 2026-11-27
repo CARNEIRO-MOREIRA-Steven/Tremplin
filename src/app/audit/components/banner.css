@@ -1,0 +1,178 @@
+
+/* ===================== TABLET (max 1024px) ===================== */
+@media (max-width: 1024px) {
+    .difference {
+        padding: 40px 30px;
+    }
+
+    .difference-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+
+    .diff-card {
+        width: 100%;
+    }
+}
+
+/* ===================== MOBILE (max 768px) ===================== */
+@media (max-width: 768px) {
+    .difference {
+        padding: 30px 20px;
+    }
+
+    .difference-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .diff-card {
+        width: 100%;
+    }
+
+    .difference-title {
+        margin-bottom: 20px;
+        padding: 15px;
+    }
+}
+
+/* ===================== SMALL MOBILE (max 480px) ===================== */
+@media (max-width: 480px) {
+    .difference {
+        padding: 25px 12px;
+    }
+
+    .difference-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ===================== AUDIT - BANNER - RESPONSIVE ===================== */
+
+.banner-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    background-color: #000;
+    width: 100%;
+}
+
+.banner-container h1 {
+    text-align: center;
+    padding: 50px;
+}
+
+.banner-container img {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.hero-tu-te-demandes {
+    background-color: #ce82bb;
+    width: 100%;
+    padding: 50px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.hero-tu-te-demandes h2{
+    text-transform: uppercase;
+    color: #fff;
+    text-shadow: 0 0 3px #000000, 0 0 6px #000, 0 0 48px #000;
+    text-align: center;
+    font-family: "Kodchasan", sans-serif;
+}
+
+.hero-media img {
+    width: 100vw;
+    height: 100%;
+    object-fit: cover;
+}
+.hero-media .mobile{
+    display: none;
+}
+
+.hero-analyse {
+    padding: 50px;
+}
+
+/* ===================== TABLET (max 1024px) ===================== */
+@media (max-width: 1024px) {
+    .banner-container {
+        gap: 30px;
+    }
+
+    .banner-container img {
+        width: 280px;
+        height: 220px;
+    }
+
+    .banner-container h1 {
+        padding: 30px;
+    }
+
+    .hero-tu-te-demandes {
+        padding: 35px 30px;
+    }
+
+    .hero-analyse {
+        padding: 30px;
+        width: 90%;
+    }
+}
+
+/* ===================== MOBILE (max 768px) ===================== */
+@media (max-width: 768px) {
+    .banner-container {
+        gap: 20px;
+    }
+    .wrap.banner{
+        gap: 0;
+    }
+
+    .banner-container img {
+        width: 220px;
+        height: 170px;
+    }
+
+    .hero-tu-te-demandes,
+    .hero-analyse {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .banner-container h1 {
+        word-wrap: break-word;
+        padding: 20px;
+    }
+
+    .hero-analyse {
+        width: auto;
+    }
+
+    .hero-media .desktop{
+        display: none;
+    }
+    .hero-media .mobile{
+        display: flex;
+        width: 100%;
+        height: auto;
+        margin-bottom: 20px;
+    }
+}
+
+.neon{
+    font-size: 30px;
+    color: #fff !important;
+    text-shadow: 0 0 6px #000;
+}
+
+.hero-tu-te-demandes p {
+    color: #000;
+    line-height: 2;
+}

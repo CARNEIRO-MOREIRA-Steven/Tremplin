@@ -1,0 +1,273 @@
+/* ===================== BANNER - RESPONSIVE ===================== */
+
+.banner-agence {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)),
+        url('../../../../public/un-bureau-lumineux.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    width: 100%;
+    padding: 50px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ===================== AVIS ===================== */
+
+.banner-avis {
+    display: flex;
+    justify-content: center;
+    padding: 25px;
+}
+
+.avis-glass-effect {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: fit-content;
+    padding: 10px 20px;
+
+    background: rgba(255, 255, 255, 0.2);
+
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.banner-image {
+    width: 30px;
+    object-fit: contain;
+}
+
+.banner-avis-texte {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===================== TEXTE ===================== */
+
+.banner-agence-texte {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    gap: 40px;
+
+    text-align: center;
+}
+
+.banner-agence-texte aside {
+    width: 50%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    font-size: 18px;
+    color: white;
+}
+
+.banner-agence-texte p {
+    font-family: 'Gill Sans', sans-serif;
+}
+
+.banner-marionfabrice {
+    height: 400px;
+    width: auto;
+
+    object-fit: contain;
+
+    position: relative;
+    bottom: -50px;
+}
+
+/* ===================== LOGO SECTION ===================== */
+
+.banner-logo {
+    width: 100%;
+    overflow: hidden;
+
+    padding: 50px;
+
+    background-image: url('../../../../public/background-blue.png');
+    background-position: top;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 25px;
+}
+
+.banner-logo h2 {
+    text-align: center;
+}
+
+.banner-logo a {
+    font-size: 20px;
+    text-decoration: underline;
+    font-family: 'Gill Sans', sans-serif;
+}
+
+/* ===================== MARQUEE ===================== */
+
+.logo-marquee {
+    width: 100%;
+    overflow: hidden;
+
+    position: relative;
+}
+
+.logo-group {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    /* ❌ supprime padding-right: 60px; */
+}
+
+.logo-track {
+    display: flex;
+    align-items: center;
+    gap: 60px; /* ✅ l'espacement entre les deux groupes vient d'ici */
+    width: max-content;
+    animation: scroll 30s linear infinite;
+}
+
+.logo-group img {
+    height: 150px;
+    width: auto;
+
+    object-fit: contain;
+    display: block;
+
+    flex-shrink: 0;
+
+    transition: transform 0.4s ease;
+}
+
+.logo-group img:hover {
+    transform: scale(1.1);
+}
+
+/* ===================== ANIMATION ===================== */
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* ===================== TABLET ===================== */
+
+@media (max-width: 1024px) {
+
+    .banner-agence {
+        padding: 40px 30px;
+    }
+
+    .banner-agence-texte {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .banner-agence-texte aside {
+        width: 100%;
+        font-size: 16px;
+        text-align: left;
+    }
+
+    .banner-marionfabrice {
+        width: 320px;
+        height: auto;
+    }
+
+    .banner-logo {
+        padding: 40px 30px;
+    }
+
+    .logo-group {
+        gap: 40px;
+        padding-right: 40px;
+    }
+
+    .logo-group img {
+        height: 90px;
+    }
+}
+
+/* ===================== MOBILE ===================== */
+
+@media (max-width: 768px) {
+
+    .banner-agence {
+        padding: 65px 20px 0;
+    }
+
+    .banner-agence-texte {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .banner-agence-texte aside {
+        width: 100%;
+
+        font-size: 15px;
+        text-align: left;
+    }
+
+    .banner-marionfabrice {
+        width: 100%;
+        height: auto;
+
+        bottom: 0;
+
+        align-self: center;
+        object-fit: contain;
+    }
+
+    .banner-avis {
+        padding: 15px;
+    }
+
+    .banner-logo {
+        padding: 30px 20px;
+    }
+
+    .banner-logo h2 {
+        font-size: 16px;
+    }
+
+    .banner-logo a {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .logo-track {
+        gap: 25px;
+        animation: scroll 18s linear infinite;
+    }
+
+    .logo-group {
+        gap: 25px;
+        /* ❌ plus de padding-right */
+    }
+
+    .logo-group img {
+        height: 80px;
+    }
+}

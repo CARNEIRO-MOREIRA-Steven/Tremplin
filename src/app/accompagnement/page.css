@@ -1,0 +1,632 @@
+/* ===================== ACCOMPAGNEMENTS PAGE - RESPONSIVE ===================== */
+
+.accompagnements-page {
+    background: #000;
+    color: var(--white);
+    overflow-x: hidden;
+}
+
+.btn-main {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--dark);
+    color: var(--white);
+    border: 1.5px solid var(--white);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+    padding: 13px 28px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-decoration: none;
+}
+.btn-main:hover { background: rgba(255,255,255,0.1); }
+.btn-main .arr { background: var(--pink); color: #fff; width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.btn-sub {  color: var(--gray); font-style: italic; margin-top: 7px; }
+
+/* ══ HERO ══ */
+.hero {
+    background: var(--dark);
+    padding: 50px 0 0 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.hero-title {
+    background-color: #ce82bb;
+    padding: 25px;
+    word-wrap: break-word;
+    color: #fff;
+}
+
+.hero-subtitle {
+    text-transform: uppercase;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.hero-subtitle span { color: #ce82bb; }
+
+.hero-desc {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 0 0 50px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+/* ══ OFFERS ══ */
+.offers {
+    background: var(--black);
+    padding: 0 50px;
+    border-bottom: 1px solid var(--border);
+}
+
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+    overflow: hidden;
+}
+
+.offer-card {
+    text-align: center;
+    flex-direction: column;
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    color: #000;
+}
+
+.offer-card p, .offer-card li, .offer-subtitle, .offer-details-link { color: #000;     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+;}
+
+.offer-details-link{
+  text-decoration: underline;
+}
+
+.offer-card.first { background-color: #ce82bb; }
+.offer-card.second { background-color: #7abd73; }
+.offer-card.three { background-color: #5aceb8; }
+
+.offer-tag { text-transform: uppercase; font-family: 'Gill Sans', sans-serif; }
+
+.offer-name {
+    font-family: 'JosefinSans';
+    font-size: 35px;
+    font-weight: 300;
+    color: #fff;
+}
+
+.first .offer-name { text-shadow: 0 0 3px #5aceb8, 0 0 6px #5aceb8, 0 0 48px #5aceb8; }
+.second .offer-name { text-shadow: 0 0 3px #ce82bb, 0 0 6px #ce82bb, 0 0 48px #ce82bb; }
+.three .offer-name { text-shadow: 0 0 3px #7abd73, 0 0 6px #7abd73, 0 0 48px #7abd73; }
+
+.offer-price {
+    font-family: 'JosefinSans';
+    font-size: 25px;
+    font-weight: 300;
+    color: #fff;
+    text-shadow: 0 0 3px #000, 0 0 6px #fff, 0 0 48px #fff;
+    height: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.accompagnements-page ul {
+    list-style: none;
+    text-align: start;
+}
+
+.offer-subtitle {
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.offer-includes {
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.offer-card a {
+  width: 100%;
+}
+
+.offer-includes li::before {
+  content: '+ ';
+  color: #000;
+  font-weight: 700;
+  flex-shrink: 0;
+
+}
+.border-offer { width: 100%; height: 1px; background-color: #000; }
+
+.offer-desc {font-family: 'Gill Sans', sans-serif; height: auto;
+        max-height: 120px;}
+.offer-tagline { height: 75px; text-transform: uppercase; margin-bottom: 15px;}
+.offer-subtagline { height: 135px; text-align: justify; }
+.offer-includes { height: 280px; }
+
+/* ══ TABLEAU COMPARATIF ══ */
+.compare { padding: 50px; }
+
+.table-wrap {
+    border: solid 25px #ce82bb;
+    padding: 20px;
+}
+
+table { width: 100%; border-collapse: collapse; }
+
+thead th {
+    background: var(--card);
+    padding: 14px 12px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    text-align: center;
+    border: 1px solid var(--border);
+}
+
+tbody tr.section-row td {
+    text-transform: uppercase;
+    padding: 10px 12px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+}
+
+tbody td {
+    padding: 10px 12px;
+    text-align: center;
+    border: 1px solid var(--border);
+    color: #fff;
+    vertical-align: middle;
+    line-height: 1.4;
+}
+
+tbody td:first-child { padding: 10px; text-align: left; color: #fff; }
+tbody tr:hover td { background: rgba(255,255,255,0.02); }
+
+.check { color: #7abd73; font-weight: 700; }
+.cross { color: rgb(255, 0, 0); }
+
+th { width: 25%; }
+th img { width: 100px; object-fit: cover; height: auto; }
+
+.offer-name-audit { font-family: 'JosefinSans'; text-shadow: 0 0 3px #5aceb8, 0 0 6px #5aceb8, 0 0 48px #5aceb8; }
+.offer-name-alignement { font-family: 'JosefinSans'; text-shadow: 0 0 3px #ce82bb, 0 0 6px #ce82bb, 0 0 48px #ce82bb; }
+.offer-name-rebranding { font-family: 'JosefinSans'; font-weight: 500; text-shadow: 0 0 3px #7abd73, 0 0 6px #7abd73, 0 0 48px #7abd73; }
+th span { font-weight: 500; font-family: 'JosefinSans'; }
+
+.section-row.clarte       td { color: #ce82bb; }
+.section-row.identite     td { color: #5aceb8; }
+.section-row.communication td { color: #7abd73; }
+.section-row.sessions     td { color: #ce82bb; }
+.section-row.livrables    td { color: #5aceb8; }
+.section-row.experience   td { color: #7abd73; }
+
+/* ══ CTA FINAL ══ */
+.cta-final {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+
+.cta-final p {  color: var(--gray); margin-bottom: 6px; }
+
+.cta-final .subtitle {
+    font-family: 'GiveYouGlory';
+    font-size: 20px;
+}
+
+.cta-final-title {
+    font-family: 'Kodchasan';
+    width: fit-content;
+    border: solid 1px #fff;
+    padding: 10px 30px;
+    border-radius: 50px;
+    gap: 50px;
+}
+
+/* ══ FOOTER ══ */
+.page-footer {
+    background: var(--dark);
+    border-top: 1px solid var(--border);
+    padding: 32px 0;
+    text-align: center;
+    color: var(--gray);
+    line-height: 1.9;
+}
+
+.footer-inner { display: grid; grid-template-columns: 200px 1fr; gap: 32px; align-items: start; }
+.footer-left { text-align: left; color: var(--gray); line-height: 1.7; }
+.footer-right { color: var(--pink); text-transform: uppercase; letter-spacing: 0.5px; }
+
+.offer-title-group { position: relative;
+height: 70px; }
+
+/* ══════════════════════════════════════════════
+   TABLET LARGE (max 1024px)
+══════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+    .offers { padding: 0 30px; }
+
+    .offers-grid {
+        gap: 25px;
+    }
+
+    .offer-desc { height: auto; }
+    .offer-tagline { height: auto; }
+    .offer-subtagline { height: auto; }
+    .offer-includes { height: auto; }
+
+    .compare { padding: 40px 30px; }
+
+    .table-wrap {
+        border-width: 15px;
+        padding: 10px;
+    }
+}
+
+/* ══════════════════════════════════════════════
+   TABLET (max 768px) — RESPONSIVE COMPLET
+══════════════════════════════════════════════ */
+@media (max-width: 768px) {
+
+    /* HERO */
+    .hero {
+        padding: 0;
+        gap: 20px;
+    }
+
+    .hero-title{
+      padding: 50px 20px;
+    }
+
+    .offer-name{
+      font-size: 30px;
+    }
+
+    .hero-subtitle, .hero-desc {
+        padding: 20px;
+    }
+
+    .hero-desc { padding: 0 20px 30px; }
+
+    /* OFFERS — cartes en colonne */
+    .offers { padding: 20px; }
+
+    .offers-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .offer-desc, .offer-subtagline, .offer-includes, .offer-tagline {
+        height: auto;
+    }
+
+    /* CTA FINAL */
+    .cta-final { padding:20px 20px 50px 20px; gap: 15px;
+    text-align: center; }
+
+    /* TABLEAU — scroll horizontal */
+    .compare { padding: 0; }
+
+
+    /* Footer */
+    .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* ══════════════════════════════════════════════
+   TABLEAU COMPARATIF — DESKTOP
+══════════════════════════════════════════════ */
+
+.compare {
+  padding: 50px;
+}
+
+.compare-title {
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 24px;
+  color: #fff;
+  font-family: 'JosefinSans', sans-serif;
+}
+
+/* Wrapper avec bordure rose */
+.table-wrap {
+  border: solid 25px #ce82bb;
+  padding: 20px;
+}
+
+/* Le conteneur scrollable (actif seulement sur mobile via JS) */
+.table-scroll {
+  width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* ── En-tête ── */
+thead th {
+  background: #111;
+  padding: 14px 12px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: 700;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.08);
+  color: #fff;
+}
+
+.th-label-corner {
+  width: 30%;
+}
+
+.th-offer {
+  width: calc(70% / 3);
+  transition: background 0.3s;
+}
+
+/* Colonne active mise en avant sur mobile */
+.th-active {
+  background: rgba(255,255,255,0.04) !important;
+  box-shadow: inset 0 0 0 2px var(--col-color);
+}
+
+.th-name {
+  font-family: 'JosefinSans', sans-serif;
+  font-size: 14px;
+  margin: 4px 0 2px;
+  font-weight: 400;
+}
+
+.th-price {
+  font-family: 'Gill Sans', sans-serif;
+  font-size: 15px;
+  color: #fff;
+  font-weight: 300;
+}
+
+/* ── Corps ── */
+tbody tr.section-row td {
+  text-transform: uppercase;
+  padding: 10px 12px;
+  font-family: 'Gill Sans', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+tbody td {
+  padding: 10px 12px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.06);
+  color: #fff;
+  vertical-align: middle;
+  line-height: 1.4;
+}
+
+.td-label {
+  text-align: left;
+  color:#fff !important;
+  font-family: 'Gill Sans', sans-serif;
+}
+
+tbody tr:hover td {
+  background: rgba(255,255,255,0.02);
+}
+
+/* Couleurs des cellules check/cross/note */
+.check { color: #7abd73; font-weight: 700; }
+.cross { color: #e03; }
+.note  {  color: #fff; font-style: italic; display: block; margin-top: 2px; }
+
+/* Couleurs sections */
+.section-row.clarte       td { color: #ce82bb; }
+.section-row.identite     td { color: #5aceb8; }
+.section-row.communication td { color: #7abd73; }
+.section-row.sessions     td { color: #ce82bb; }
+.section-row.livrables    td { color: #5aceb8; }
+.section-row.experience   td { color: #7abd73; }
+
+/* Noms offres dans header tableau */
+.offer-name-audit      { font-family: 'JosefinSans', sans-serif; text-shadow: 0 0 6px #5aceb8; color: #5aceb8; }
+.offer-name-alignement { font-family: 'JosefinSans', sans-serif; text-shadow: 0 0 6px #ce82bb; color: #ce82bb; }
+.offer-name-rebranding { font-family: 'JosefinSans', sans-serif; text-shadow: 0 0 6px #7abd73; color: #7abd73; font-weight: 500; }
+
+thead th span {
+  font-weight: 500;
+  font-family: 'JosefinSans', sans-serif;
+}
+
+
+
+/* ══════════════════════════════════════════════
+   MOBILE (max 768px)
+══════════════════════════════════════════════ */
+@media (max-width: 768px) {
+  .compare {
+    padding: 30px 0;
+  }
+
+  .compare-title {
+    padding: 0 20px;
+    margin-bottom: 16px;
+  }
+
+  /* Navigation UX — visible sur mobile */
+  .table-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 0 20px 12px;
+  }
+
+  /* Dots */
+  .table-nav-dots {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .table-nav-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255,255,255,0.15);
+    cursor: pointer;
+    transition: background 0.25s, transform 0.25s;
+    padding: 0;
+  }
+
+  .table-nav-dot.active {
+    background: var(--dot-color);
+    transform: scale(1.4);
+  }
+
+  /* Flèches + label */
+  .table-nav-arrows {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .table-nav-arrow {
+    background: none;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 50%;
+    width: 34px;
+    height: 34px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, border-color 0.2s;
+    line-height: 1;
+  }
+
+  .table-nav-arrow:hover:not(:disabled) {
+    background: rgba(255,255,255,0.08);
+    border-color: rgba(255,255,255,0.4);
+  }
+
+  .table-nav-arrow:disabled {
+    opacity: 0.2;
+    cursor: default;
+  }
+
+  .table-nav-label {
+    font-family: 'JosefinSans', sans-serif;
+    font-size: 16px;
+    min-width: 100px;
+    text-align: center;
+    transition: color 0.3s;
+  }
+
+  /* Hint scroll */
+  .table-scroll-hint {
+    font-size: 14px;
+    color: rgba(255,255,255,0.3);
+    letter-spacing: 0.5px;
+    font-style: italic;
+    margin: 0;
+  }
+
+  /* Tableau scrollable horizontalement */
+  .table-wrap {
+    border: 12px solid #ce82bb;
+    padding: 0;
+  }
+
+  .table-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+  }
+
+  .table-scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+
+  /* Colonne labels sticky */
+  .th-label-corner,
+  .td-label {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    background: #111;
+    min-width: 120px;
+    max-width: 135px;
+    word-break: break-word;
+    white-space: normal;
+  }
+
+  /* Header sticky vertical */
+  thead th {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    padding: 8px 6px;
+  }
+
+  .th-label-corner {
+    z-index: 4; /* coin supérieur gauche au-dessus de tout */
+  }
+
+  /* Sections : fond opaque pour masquer le scroll derrière */
+  .section-row td:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    background: #0a0a0a;
+  }
+
+  .section-row td {
+    background: #0a0a0a;
+  }
+
+  /* Colonnes offres */
+  .th-offer {
+    min-width: 140px;
+    scroll-snap-align: start;
+  }
+
+  tbody td {
+    padding: 8px 6px;
+    min-width: 140px;
+  }
+
+  .td-label {
+    padding: 8px 6px;
+  }
+
+  .th-name {
+    font-size: 12px;
+  }
+
+  .th-price {
+    font-size: 11px;
+  }
+}
+
+.offer-price span{
+  color: #000;
+  text-shadow: none;
+  font-family: 'Gill Sans', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+}

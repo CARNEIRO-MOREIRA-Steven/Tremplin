@@ -1,0 +1,49 @@
+
+.admin-header {
+  padding: 16px 5%;
+  background: #ce82bb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+}
+.logout-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+.admin-header div{
+    display: flex;
+    gap: 20px;
+}
+
+.logout-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 15px;
+  border: 1px solid #e1e5ed;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #000;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.logo-admin{
+    width: 100px;
+}
+
+.logout-button:hover {
+  background: #f8faff;
+  border-color: #cbd5e1;
+}
+
+.logout-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}

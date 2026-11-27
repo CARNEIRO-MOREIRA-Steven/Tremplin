@@ -1,0 +1,293 @@
+/* ===================== AGENCE - RESPONSIVE ===================== */
+
+.agence-container {
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.agence-content-image {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.agence-container img {
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    object-fit: cover;
+}
+
+.agence-details {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 25px;
+    text-align: start;
+    width: 100%;
+    max-width: 1000px;
+}
+
+.agence-details h2 {
+    font-size: 40px;
+    padding: 15px;
+    color: #ce82bb;
+    text-shadow: 0 0 6px #000, 0 0 12px #ce82bb;
+}
+
+.agence-details h3 {
+    font-family: 'Kodchasan';
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 30px;
+}
+.agence-details p {
+    font-family: 'Gill Sans', sans-serif;
+    text-align: justify;
+}
+
+.agence-details-second-content {
+    color: #5aceb8 !important;
+    text-shadow: 0 0 6px #000, 0 0 12px #5aceb8;
+}
+
+.agence-details-third-content {
+    color: #7abd73 !important;
+    text-shadow: 0 0 6px #000, 0 0 12px #7abd73;
+}
+
+.first-article {
+    background-color: #ce82bb;
+}
+
+.second-article {
+    background-color: #5aceb8;
+}
+
+.third-article {
+    background-color: #7abd73;
+}
+
+.agence-articles-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 25px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.agence-articles-container article {
+    width: 300px;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+article h4 {
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #fff;
+    text-shadow: 0 0 3px #000000, 0 0 6px #000, 0 0 48px #000;
+}
+
+article p {
+    font-size: 16px;
+    font-family: 'Gill Sans', sans-serif;
+    color: #000;
+    text-align: justify;
+    font-weight: 500;
+
+}
+article li{
+    font-family: 'Gill Sans', sans-serif;
+    color: #000;
+    text-align: justify;
+}
+
+.agence-articles-container ul {
+    list-style: none;
+    
+}
+
+/* .agence-container a {
+    color: #40B3E5;
+    border: solid 1px #40B3E5;
+    padding: 10px;
+    border-radius: 50px;
+} */
+
+#fabrice-name-neon,
+#marion-name-neon {
+    width: 200px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.marion-name,
+.fabrice-name {
+    position: absolute;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.marion-name {
+    top: 100px;
+}
+.fabrice-name {
+    top: 50px;
+}
+
+.marion-name {
+    top: 80px;
+    right: 20px;
+}
+
+.marion-name p,
+.fabrice-name p {
+    text-align: center;
+    color: #000000;
+    font-size: 16px;
+    text-transform: uppercase;
+    font-family: 'Kodchasan';
+}
+#arrow.right{
+    width: 70px;
+    rotate: 140deg;
+    height: auto;
+    object-fit: cover;
+}
+#arrow.left{
+    width: 70px;
+    rotate: 20deg;
+    height: auto;
+    object-fit: cover;
+    transform: rotateY(3.142rad);
+}
+
+.marion-name {
+    width: 300px;
+    top: 40px;
+}
+
+/* ===================== TABLET (max 1024px) ===================== */
+@media (max-width: 1024px) {
+    .agence-container {
+        padding: 40px 30px;
+    }
+
+    .agence-details h2 {
+        font-size: 30px;
+    }
+
+    .agence-details h3 {
+        font-size: 24px;
+    }
+
+    .agence-articles-container {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .agence-articles-container article {
+        width: calc(50% - 20px);
+        min-width: 240px;
+    }
+
+    #fabrice-name-neon,
+    #marion-name-neon {
+        width: 150px;
+        height: 65px;
+    }
+
+    .fabrice-name {
+        top: 60px;
+    }
+
+    .marion-name {
+        top: 30px;
+        right: 10px;
+        width: 220px;
+    }
+
+    .marion-name p,
+    .fabrice-name p {
+        font-size: 13px;
+    }
+}
+
+/* ===================== MOBILE (max 768px) ===================== */
+@media (max-width: 768px) {
+    .agence-container {
+        padding: 0px 20px 0px 20px;
+    }
+
+    .agence-details {
+        padding: 25px 0px 50px;
+        gap: 25px;
+    }
+
+    .agence-details h2 {
+        font-size: 24px;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .agence-details h3 {
+        font-size: 20px;
+    }
+
+    .agence-articles-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .agence-articles-container article {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    /* Neon names: repositionner sur mobile pour rester lisibles */
+    .fabrice-name {
+        width: 100%;
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 10px;
+        padding: 8px 0;
+        display: none;
+    }
+
+    .marion-name {
+        width: 100%;
+        flex-direction: row;
+        justify-content: flex-end;
+        gap: 10px;
+        padding: 8px 0;
+        top: unset;
+        right: unset;
+        display: none;
+    }
+
+    #fabrice-name-neon,
+    #marion-name-neon {
+        width: 120px;
+        height: 50px;
+    }
+
+    .marion-name p,
+    .fabrice-name p {
+        font-size: 11px;
+        text-align: left;
+    }
+
+    .agence-content-image {
+        gap: 8px;
+    }
+}
