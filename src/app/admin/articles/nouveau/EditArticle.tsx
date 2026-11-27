@@ -4,6 +4,7 @@
 import { useEffect, useState } from "react";
 import HeaderAdmin from "../../HeaderAdmin";
 import CreateArticleForm from "./CreateArticleForm";
+import type { ContentBlock } from "@/lib/articles";
 
 interface ArticleData {
   id: number;
@@ -17,11 +18,7 @@ interface ArticleData {
   metaTitle: string;
   metaDescription: string;
   readingTime: string;
-  content: {
-    type: "paragraph" | "heading2" | "heading3" | "heading4" | "list";
-    text?: string;
-    items?: string[];
-  }[];
+  content: ContentBlock[];
   status: "draft" | "published";
 }
 
