@@ -34,7 +34,6 @@ const ALLOWED_TYPES = {
 
 export async function POST(request: Request) {
   try {
-    // Vérification de la session administrateur
     const session = await getAdminSession();
 
     if (!session) {
@@ -44,7 +43,6 @@ export async function POST(request: Request) {
       );
     }
 
-    // Vérification du type de contenu
     const contentType = request.headers.get("content-type") || "";
 
     if (!contentType.includes("multipart/form-data")) {
@@ -83,7 +81,6 @@ export async function POST(request: Request) {
 
     const buffer = Buffer.from(await file.arrayBuffer());
 
-    // Vérification réelle de la signature du fichier
     if (!fileType.signature(buffer)) {
       return NextResponse.json(
         { error: "Le contenu du fichier est invalide." },
@@ -91,33 +88,26 @@ export async function POST(request: Request) {
       );
     }
 
-    // Dossier de stockage
-    const uploadDirectory = path.resolve(
-      process.cwd(),
-      "public",
-      "blog",
-      "uploads",
-      "articles"
-    );
+    const uploadDirectory = process.env.ARTICLE_UPLOAD_DIR;
+
+    if (!uploadDirectory) {
+      throw new Error("La variable ARTICLE_UPLOAD_DIR est manquante.");
+    }
 
     await mkdir(uploadDirectory, { recursive: true });
 
-    // Nom de fichier unique
     const filename = `${randomUUID()}.${fileType.extension}`;
-
     const destination = path.join(uploadDirectory, filename);
 
     await writeFile(destination, buffer, { flag: "wx" });
 
-    // Adresse publique de l'image
-    const url = `/blog/uploads/articles/${filename}`;
+    const url = `/api/articles/images/${filename}`;
 
     return NextResponse.json({
       success: true,
       filename,
       url,
     });
-
   } catch (error) {
     console.error("Erreur upload article :", error);
 
